@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealDrop — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="Black Friday 2026 deals that were actually checked: real products, real stores, real prices, and an honest verdict on every one.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffb020'/%3E%3Ctext x='16' y='23' font-size='18' font-weight='bold' text-anchor='middle' font-family='Arial' fill='%23241300'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <p class="kicker">BLACK FRIDAY 2026 · NOV 27 – CYBER MONDAY NOV 30</p>
+    <h1>Deal<span>Drop</span></h1>
+    <p class="tag">Every deal checked. Every price verified.<br>No fake discounts.</p>
+    <p class="countdown" id="countdown">Cyber Monday ends soon</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<div class="filters" id="filters">
+  <div class="filters-in">
+    <input id="search" type="search" placeholder="Search deals — try “airpods”…" aria-label="Search deals">
+    <div class="selects">
+      <label>Store <select id="store" aria-label="Filter by store"></select></label>
+      <label>Min. discount <select id="minoff" aria-label="Minimum discount">
+        <option value="0">Any</option><option value="30">30%+</option><option value="40">40%+</option><option value="50">50%+</option>
+      </select></label>
+      <label>Sort <select id="sort" aria-label="Sort deals">
+        <option value="best">Best deals first</option><option value="pct">Biggest % off</option>
+        <option value="save">Biggest $ saving</option><option value="low">Lowest price</option><option value="high">Highest price</option>
+      </select></label>
+    </div>
+    <div class="chips" id="chips"></div>
+    <p class="count" id="count"></p>
+  </div>
+</div>
+
+<main>
+  <section class="grid" id="grid" aria-live="polite"></section>
+
+  <section class="compare">
+    <h2>Same product, different store</h2>
+    <p class="sec-sub">We priced the same product at two stores, so the cheaper one wins on facts — not on a bigger sticker.</p>
+    <div class="cmp-grid" id="compare"></div>
+  </section>
+
+  <section class="verify">
+    <h2>How we verify a deal</h2>
+    <div class="verify-grid">
+      <div><b>1 · Read the store</b><p>Each price was read from the store itself or from a deals source that names the store, on 27 Nov 2026. The source is printed on every card.</p></div>
+      <div><b>2 · Check the maths</b><p>The discount on the card is computed from the two prices shown. If they do not add up, the card is wrong — tell us.</p></div>
+      <div><b>3 · Call it honestly</b><p><span class="b-newlow">NEW LOW</span> is the lowest price found this year. <span class="b-strong">STRONG DEAL</span> is a real cut. <span class="b-routine">ROUTINE</span> is a small, ordinary cut. <span class="b-notdeal">NOT A DEAL</span> is priced above its usual price — we list it so you do not buy it.</p></div>
+      <div><b>4 · Say when</b><p>Every card shows when its price was checked. Prices move hourly in Black Friday week — always confirm at the store before you buy.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><b>DealDrop</b> — an independent Black Friday 2026 deal finder. Not affiliated with Amazon, Best Buy, Target, Walmart, Apple, Disney or any store listed. Store names and product names belong to their owners.</p>
+  <p>All 55 deals checked 27 Nov 2026, 06:55 UTC. Sources: CNN Underscored, Yahoo Shopping, Good Housekeeping, BuzzFeed Shopping, Product Bible, 9to5Toys, Target and Best Buy Black Friday ads, GameGavel, Top10-Best, ComicBook, Brief.news, CheatCC / T3, BeeBulletin, Medium.</p>
+  <p>Prices change fast during Black Friday week. The store's live price is the final word.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
